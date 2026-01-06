@@ -1,1 +1,3 @@
-com/imt/framework/web/tuto/TutoApplicationTests.class
+com\imt\framework\web\tuto\entities\LivreTest.class
+com\imt\framework\web\tuto\repositories\LivreRepositoryTest.class
+com\imt\framework\web\tuto\TutoApplicationTests.class
